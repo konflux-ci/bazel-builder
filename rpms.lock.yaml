@@ -200,13 +200,13 @@ arches:
     name: git-core-doc
     evr: 2.52.1-1.el9_9
     sourcerpm: git-2.52.1-1.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.2.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 577620
-    checksum: sha256:e684296d9e6c0bf576fea9c8b69fffeb8633a3e174b806582f7e070deb0ad889
+    size: 576893
+    checksum: sha256:3f8abeec1d485d3a75af600c94b8b5c08e925303d3912edfff4acb1f10774032
     name: glibc-devel
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/graphene-1.10.6-2.el9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
     size: 100496
@@ -298,13 +298,13 @@ arches:
     name: jbigkit-libs
     evr: 2.1-23.el9
     sourcerpm: jbigkit-2.1-23.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-741.29.1.el9_9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-741.33.1.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 2772809
-    checksum: sha256:fe49533ce3b10ba3d0acd54b66c7fdb3d36b3ed0de3686d4dc64eb58f8a9b55f
+    size: 2789461
+    checksum: sha256:bf09e5eb9770721a520cb586a4dc03018c1bcded8df8b8ec5ea1db8f41d1e6c6
     name: kernel-headers
-    evr: 5.14.0-741.29.1.el9_9
-    sourcerpm: kernel-5.14.0-741.29.1.el9_9.src.rpm
+    evr: 5.14.0-741.33.1.el9_9
+    sourcerpm: kernel-5.14.0-741.33.1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/l/lcms2-2.12-3.el9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
     size: 171119
@@ -1453,13 +1453,13 @@ arches:
     name: cryptsetup-libs
     evr: 2.8.6-2.el9
     sourcerpm: cryptsetup-2.8.6-2.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/c/cups-libs-2.3.3op2-39.el9_8.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/c/cups-libs-2.3.3op2-42.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 270271
-    checksum: sha256:887d49338e7dd7d015aec22a9cf53af9c25653f241d53fe73bf590787ae86672
+    size: 270710
+    checksum: sha256:8d2fb1b092f15c7d14820426e869fb085ddc7691c9acd5ed220d969cae82bd41
     name: cups-libs
-    evr: 1:2.3.3op2-39.el9_8
-    sourcerpm: cups-2.3.3op2-39.el9_8.src.rpm
+    evr: 1:2.3.3op2-42.el9_9
+    sourcerpm: cups-2.3.3op2-42.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/d/device-mapper-1.02.207-6.el9.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 148325
@@ -2608,12 +2608,12 @@ arches:
     checksum: sha256:cb7f215846df6ea990efec49efb82a454edf177404bb71b78b6da5fb46316bb2
     name: cryptsetup
     evr: 2.8.6-2.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/source/SRPMS/Packages/c/cups-2.3.3op2-39.el9_8.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/source/SRPMS/Packages/c/cups-2.3.3op2-42.el9_9.src.rpm
     repoid: ubi-9-for-aarch64-baseos-source-rpms
-    size: 8153199
-    checksum: sha256:ce2455bd80df9e731a6ac535ad7e370baa1717c297da4964be2360669f416ef5
+    size: 8156037
+    checksum: sha256:ccadeaf9fe6711e759cc000532f0d65f571e6844750c6028737a8989f6db3b12
     name: cups
-    evr: 1:2.3.3op2-39.el9_8
+    evr: 1:2.3.3op2-42.el9_9
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/source/SRPMS/Packages/e/elfutils-0.195-1.el9.src.rpm
     repoid: ubi-9-for-aarch64-baseos-source-rpms
     size: 12063882
@@ -2638,12 +2638,12 @@ arches:
     checksum: sha256:ea44f816d2f358c83ba78f2a05962db3f0efa4bef62e2e7f4a4dccc55529c457
     name: glib-networking
     evr: 2.68.3-3.el9_9.1
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/source/SRPMS/Packages/g/glibc-2.34-290.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/source/SRPMS/Packages/g/glibc-2.34-290.el9_9.2.src.rpm
     repoid: ubi-9-for-aarch64-baseos-source-rpms
-    size: 20524270
-    checksum: sha256:341a60277f0acd08c83da9051a513124280d617425e7e68747d27cb85ac285aa
+    size: 20530003
+    checksum: sha256:9416be5e03a730befdca057f06db0eb1c056ec23fa9d46e88e7b9a59af440353
     name: glibc
-    evr: 2.34-290.el9_9
+    evr: 2.34-290.el9_9.2
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/source/SRPMS/Packages/g/graphite2-1.3.14-9.el9.src.rpm
     repoid: ubi-9-for-aarch64-baseos-source-rpms
     size: 6312801
@@ -3047,13 +3047,13 @@ arches:
     name: git-core-doc
     evr: 2.52.1-1.el9_9
     sourcerpm: git-2.52.1-1.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.ppc64le.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.2.ppc64le.rpm
     repoid: ubi-9-for-ppc64le-appstream-rpms
-    size: 591403
-    checksum: sha256:c0ef77cebe0e548aa6ed7ee61f4421029f331943a340338e7428454a1e75f7e8
+    size: 590660
+    checksum: sha256:441535635bf95210ca4da345749d4ea0865fdeb0931d00eec747d988ee626451
     name: glibc-devel
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/g/graphene-1.10.6-2.el9.ppc64le.rpm
     repoid: ubi-9-for-ppc64le-appstream-rpms
     size: 92225
@@ -3145,13 +3145,13 @@ arches:
     name: jbigkit-libs
     evr: 2.1-23.el9
     sourcerpm: jbigkit-2.1-23.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/k/kernel-headers-5.14.0-741.29.1.el9_9.ppc64le.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/k/kernel-headers-5.14.0-741.33.1.el9_9.ppc64le.rpm
     repoid: ubi-9-for-ppc64le-appstream-rpms
-    size: 2796609
-    checksum: sha256:58dccc604edda886873fc67ca3c6d885537e8a17178f81024b36958591a50363
+    size: 2813277
+    checksum: sha256:e1ce652d76109d0cea119f54b4c3f23c62f493569b1239c63048ce89fd78d4f9
     name: kernel-headers
-    evr: 5.14.0-741.29.1.el9_9
-    sourcerpm: kernel-5.14.0-741.29.1.el9_9.src.rpm
+    evr: 5.14.0-741.33.1.el9_9
+    sourcerpm: kernel-5.14.0-741.33.1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/l/lcms2-2.12-3.el9.ppc64le.rpm
     repoid: ubi-9-for-ppc64le-appstream-rpms
     size: 198719
@@ -4300,13 +4300,13 @@ arches:
     name: cryptsetup-libs
     evr: 2.8.6-2.el9
     sourcerpm: cryptsetup-2.8.6-2.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/os/Packages/c/cups-libs-2.3.3op2-39.el9_8.ppc64le.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/os/Packages/c/cups-libs-2.3.3op2-42.el9_9.ppc64le.rpm
     repoid: ubi-9-for-ppc64le-baseos-rpms
-    size: 324483
-    checksum: sha256:a572107ee7005f5a8feced53282328a95725258bc00aa15bb029aa2e1bbb7de1
+    size: 324508
+    checksum: sha256:fe9405fa9c2a56ddc6b61c79becd8cb84ee3e25a0272c5f5e41fc51fb5a1b063
     name: cups-libs
-    evr: 1:2.3.3op2-39.el9_8
-    sourcerpm: cups-2.3.3op2-39.el9_8.src.rpm
+    evr: 1:2.3.3op2-42.el9_9
+    sourcerpm: cups-2.3.3op2-42.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/os/Packages/d/device-mapper-1.02.207-6.el9.ppc64le.rpm
     repoid: ubi-9-for-ppc64le-baseos-rpms
     size: 152733
@@ -5455,12 +5455,12 @@ arches:
     checksum: sha256:cb7f215846df6ea990efec49efb82a454edf177404bb71b78b6da5fb46316bb2
     name: cryptsetup
     evr: 2.8.6-2.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/source/SRPMS/Packages/c/cups-2.3.3op2-39.el9_8.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/source/SRPMS/Packages/c/cups-2.3.3op2-42.el9_9.src.rpm
     repoid: ubi-9-for-ppc64le-baseos-source-rpms
-    size: 8153199
-    checksum: sha256:ce2455bd80df9e731a6ac535ad7e370baa1717c297da4964be2360669f416ef5
+    size: 8156037
+    checksum: sha256:ccadeaf9fe6711e759cc000532f0d65f571e6844750c6028737a8989f6db3b12
     name: cups
-    evr: 1:2.3.3op2-39.el9_8
+    evr: 1:2.3.3op2-42.el9_9
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/source/SRPMS/Packages/e/elfutils-0.195-1.el9.src.rpm
     repoid: ubi-9-for-ppc64le-baseos-source-rpms
     size: 12063882
@@ -5485,12 +5485,12 @@ arches:
     checksum: sha256:ea44f816d2f358c83ba78f2a05962db3f0efa4bef62e2e7f4a4dccc55529c457
     name: glib-networking
     evr: 2.68.3-3.el9_9.1
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/source/SRPMS/Packages/g/glibc-2.34-290.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/source/SRPMS/Packages/g/glibc-2.34-290.el9_9.2.src.rpm
     repoid: ubi-9-for-ppc64le-baseos-source-rpms
-    size: 20524270
-    checksum: sha256:341a60277f0acd08c83da9051a513124280d617425e7e68747d27cb85ac285aa
+    size: 20530003
+    checksum: sha256:9416be5e03a730befdca057f06db0eb1c056ec23fa9d46e88e7b9a59af440353
     name: glibc
-    evr: 2.34-290.el9_9
+    evr: 2.34-290.el9_9.2
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/source/SRPMS/Packages/g/graphite2-1.3.14-9.el9.src.rpm
     repoid: ubi-9-for-ppc64le-baseos-source-rpms
     size: 6312801
@@ -5901,20 +5901,20 @@ arches:
     name: git-core-doc
     evr: 2.52.1-1.el9_9
     sourcerpm: git-2.52.1-1.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.2.s390x.rpm
     repoid: ubi-9-for-s390x-appstream-rpms
-    size: 58072
-    checksum: sha256:305cd80e3eedf381fe64a8866a8927523733c776d92fb6fab4ba4cf3738ce8af
+    size: 57330
+    checksum: sha256:05ea1963ab796f3613b438dff1748d599117023d8d415d7a0e73496dd6c52a54
     name: glibc-devel
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.s390x.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.2.s390x.rpm
     repoid: ubi-9-for-s390x-appstream-rpms
-    size: 558158
-    checksum: sha256:125b45f99de6bb989719a10883c4682a4d5d14860a8f14e80275f19f2ff1853f
+    size: 557373
+    checksum: sha256:a1227f1908c55c54c0337cae3378b6700ee5da2170419f960b3b076132b4eb02
     name: glibc-headers
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/g/graphene-1.10.6-2.el9.s390x.rpm
     repoid: ubi-9-for-s390x-appstream-rpms
     size: 78247
@@ -6020,13 +6020,13 @@ arches:
     name: jbigkit-libs
     evr: 2.1-23.el9
     sourcerpm: jbigkit-2.1-23.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/k/kernel-headers-5.14.0-741.29.1.el9_9.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/k/kernel-headers-5.14.0-741.33.1.el9_9.s390x.rpm
     repoid: ubi-9-for-s390x-appstream-rpms
-    size: 2802813
-    checksum: sha256:a1e4c0684e770b74cf26fd1762343b8e2edd50cb20ac059771decb626db1b070
+    size: 2819493
+    checksum: sha256:a1c57c110c632093c4bc151db5af33842fc416f6f6e9fafe4344ca9844802993
     name: kernel-headers
-    evr: 5.14.0-741.29.1.el9_9
-    sourcerpm: kernel-5.14.0-741.29.1.el9_9.src.rpm
+    evr: 5.14.0-741.33.1.el9_9
+    sourcerpm: kernel-5.14.0-741.33.1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/l/lcms2-2.12-3.el9.s390x.rpm
     repoid: ubi-9-for-s390x-appstream-rpms
     size: 168399
@@ -7182,13 +7182,13 @@ arches:
     name: cryptsetup-libs
     evr: 2.8.6-2.el9
     sourcerpm: cryptsetup-2.8.6-2.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/os/Packages/c/cups-libs-2.3.3op2-39.el9_8.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/os/Packages/c/cups-libs-2.3.3op2-42.el9_9.s390x.rpm
     repoid: ubi-9-for-s390x-baseos-rpms
-    size: 264648
-    checksum: sha256:781ce9fa1ee1fe7197cdb243c87e3918c2755800162bbf37902aeafa9d9602b9
+    size: 263202
+    checksum: sha256:9b20830dcc833daee82ed312c90ccf58d02f82fd91feb5d1552305d8afcbffd9
     name: cups-libs
-    evr: 1:2.3.3op2-39.el9_8
-    sourcerpm: cups-2.3.3op2-39.el9_8.src.rpm
+    evr: 1:2.3.3op2-42.el9_9
+    sourcerpm: cups-2.3.3op2-42.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/os/Packages/d/device-mapper-1.02.207-6.el9.s390x.rpm
     repoid: ubi-9-for-s390x-baseos-rpms
     size: 147322
@@ -8309,12 +8309,12 @@ arches:
     checksum: sha256:cb7f215846df6ea990efec49efb82a454edf177404bb71b78b6da5fb46316bb2
     name: cryptsetup
     evr: 2.8.6-2.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/source/SRPMS/Packages/c/cups-2.3.3op2-39.el9_8.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/source/SRPMS/Packages/c/cups-2.3.3op2-42.el9_9.src.rpm
     repoid: ubi-9-for-s390x-baseos-source-rpms
-    size: 8153199
-    checksum: sha256:ce2455bd80df9e731a6ac535ad7e370baa1717c297da4964be2360669f416ef5
+    size: 8156037
+    checksum: sha256:ccadeaf9fe6711e759cc000532f0d65f571e6844750c6028737a8989f6db3b12
     name: cups
-    evr: 1:2.3.3op2-39.el9_8
+    evr: 1:2.3.3op2-42.el9_9
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/source/SRPMS/Packages/e/elfutils-0.195-1.el9.src.rpm
     repoid: ubi-9-for-s390x-baseos-source-rpms
     size: 12063882
@@ -8333,12 +8333,12 @@ arches:
     checksum: sha256:ea44f816d2f358c83ba78f2a05962db3f0efa4bef62e2e7f4a4dccc55529c457
     name: glib-networking
     evr: 2.68.3-3.el9_9.1
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/source/SRPMS/Packages/g/glibc-2.34-290.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/source/SRPMS/Packages/g/glibc-2.34-290.el9_9.2.src.rpm
     repoid: ubi-9-for-s390x-baseos-source-rpms
-    size: 20524270
-    checksum: sha256:341a60277f0acd08c83da9051a513124280d617425e7e68747d27cb85ac285aa
+    size: 20530003
+    checksum: sha256:9416be5e03a730befdca057f06db0eb1c056ec23fa9d46e88e7b9a59af440353
     name: glibc
-    evr: 2.34-290.el9_9
+    evr: 2.34-290.el9_9.2
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/source/SRPMS/Packages/g/groff-1.22.4-10.el9.src.rpm
     repoid: ubi-9-for-s390x-baseos-source-rpms
     size: 4138121
@@ -8724,20 +8724,20 @@ arches:
     name: git-core-doc
     evr: 2.52.1-1.el9_9
     sourcerpm: git-2.52.1-1.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.2.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 47017
-    checksum: sha256:0a709e953cf9f7558e879e0b0094311c221b7a5f65c91474ed80dc5879442457
+    size: 46266
+    checksum: sha256:96240bba149cd8be734f7378393b448cf08bc460b2f3a78818f6b2644103f73e
     name: glibc-devel
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.x86_64.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.2.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 567423
-    checksum: sha256:40589cc57b4a60d2eb35215b90b0e9466cbaf0b9d00f8474c7d6c0e267a84d77
+    size: 566703
+    checksum: sha256:1c3412d29073e83aae029c23bee09a27c24bc5166b2d6f68019ccc3a5e0471b8
     name: glibc-headers
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/graphene-1.10.6-2.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
     size: 68463
@@ -8829,13 +8829,13 @@ arches:
     name: jbigkit-libs
     evr: 2.1-23.el9
     sourcerpm: jbigkit-2.1-23.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.29.1.el9_9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.33.1.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 2812077
-    checksum: sha256:0c0d5091d51ca0a990f293a1583c34c2b56fb83e5259f9151c0507b5a5cb98dc
+    size: 2828717
+    checksum: sha256:e526c0ab0dee3bb2a2ce66efcab9191121a943e43ea10a4fe0407ba0a7f32ce1
     name: kernel-headers
-    evr: 5.14.0-741.29.1.el9_9
-    sourcerpm: kernel-5.14.0-741.29.1.el9_9.src.rpm
+    evr: 5.14.0-741.33.1.el9_9
+    sourcerpm: kernel-5.14.0-741.33.1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/l/lcms2-2.12-3.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
     size: 173479
@@ -9970,13 +9970,13 @@ arches:
     name: cryptsetup-libs
     evr: 2.8.6-2.el9
     sourcerpm: cryptsetup-2.8.6-2.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/c/cups-libs-2.3.3op2-39.el9_8.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/c/cups-libs-2.3.3op2-42.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 273029
-    checksum: sha256:c0031cf76552a93f139060c94617206d6084ee353b07ee6ac05669bb6fdcc1d4
+    size: 272829
+    checksum: sha256:0f5ce8be00ceec6c1da508dcbfbd13ae8bfcc7aa2e413d78b7f7efe1d2a80fd3
     name: cups-libs
-    evr: 1:2.3.3op2-39.el9_8
-    sourcerpm: cups-2.3.3op2-39.el9_8.src.rpm
+    evr: 1:2.3.3op2-42.el9_9
+    sourcerpm: cups-2.3.3op2-42.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/d/device-mapper-1.02.207-6.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 150237
@@ -11125,12 +11125,12 @@ arches:
     checksum: sha256:cb7f215846df6ea990efec49efb82a454edf177404bb71b78b6da5fb46316bb2
     name: cryptsetup
     evr: 2.8.6-2.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/c/cups-2.3.3op2-39.el9_8.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/c/cups-2.3.3op2-42.el9_9.src.rpm
     repoid: ubi-9-for-x86_64-baseos-source-rpms
-    size: 8153199
-    checksum: sha256:ce2455bd80df9e731a6ac535ad7e370baa1717c297da4964be2360669f416ef5
+    size: 8156037
+    checksum: sha256:ccadeaf9fe6711e759cc000532f0d65f571e6844750c6028737a8989f6db3b12
     name: cups
-    evr: 1:2.3.3op2-39.el9_8
+    evr: 1:2.3.3op2-42.el9_9
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/e/elfutils-0.195-1.el9.src.rpm
     repoid: ubi-9-for-x86_64-baseos-source-rpms
     size: 12063882
@@ -11155,12 +11155,12 @@ arches:
     checksum: sha256:ea44f816d2f358c83ba78f2a05962db3f0efa4bef62e2e7f4a4dccc55529c457
     name: glib-networking
     evr: 2.68.3-3.el9_9.1
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/g/glibc-2.34-290.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/g/glibc-2.34-290.el9_9.2.src.rpm
     repoid: ubi-9-for-x86_64-baseos-source-rpms
-    size: 20524270
-    checksum: sha256:341a60277f0acd08c83da9051a513124280d617425e7e68747d27cb85ac285aa
+    size: 20530003
+    checksum: sha256:9416be5e03a730befdca057f06db0eb1c056ec23fa9d46e88e7b9a59af440353
     name: glibc
-    evr: 2.34-290.el9_9
+    evr: 2.34-290.el9_9.2
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/g/graphite2-1.3.14-9.el9.src.rpm
     repoid: ubi-9-for-x86_64-baseos-source-rpms
     size: 6312801
